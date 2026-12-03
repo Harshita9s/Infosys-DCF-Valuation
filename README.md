@@ -55,7 +55,7 @@ Microsoft Excel / Google Sheets. Data from Screener.in, Yahoo Finance and the In
 
 ## About me
 
-[Your name] | [Your degree or college] | [LinkedIn link]
+Harshita Singh |linkedin.com/in/harshita9s
 
 ## Disclaimer
 
